@@ -1,0 +1,20 @@
+doctype html
+html(lang="es")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Buscador de Películas
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    include ./header.pug
+
+    main
+      h1 Busca tu película favorita 🎥
+      form(action="/film" method="POST" id="filmForm")
+        input(type="text" name="title" placeholder="Introduce el título" required)
+        button(type="submit") Buscar
+      img(src="https://e1.pxfuel.com/desktop-wallpaper/626/539/desktop-wallpaper-minions-watching-movie-watching-movie.jpg" alt="minion viendo peli" id="imgMinion")
+
+    footer
+      hr
+      p © 2025 App de Películas - Desarrollado con Node.js y Pug

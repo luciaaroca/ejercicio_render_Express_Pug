@@ -1,0 +1,33 @@
+doctype html
+html
+  head
+    title= film.Title
+    link(rel="stylesheet", href="/css/style.css")
+  body
+    include ./header.pug  
+
+    main
+      h1= film.Title
+      if film.Poster && film.Poster !== "N/A"
+        img(src=film.Poster alt=film.Title width="250")
+      p
+        strong Año:
+        |  #{film.Year}
+      p
+        strong Director:
+        |  #{film.Director}
+      p
+        strong Género:
+        |  #{film.Genre}
+      p
+        strong Sinopsis:
+        |  #{film.Plot}
+      p
+        strong IMDb Rating:
+        |  #{film.imdbRating}
+      a(href="/" class="btn-home") Volver al inicio
+
+    footer
+      hr
+      p © 2025 App de Películas - Desarrollado con Node.js y Pug
+
